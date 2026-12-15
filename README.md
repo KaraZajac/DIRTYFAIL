@@ -1230,6 +1230,10 @@ Patch authors:
 
 ---
 
+## Community
+
+Questions and ideas are welcome in this project's thread in [The Abyss](https://discord.gg/TGh8Ww2acj), my Discord server for cybersecurity, geopolitics, elections and privacy.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
