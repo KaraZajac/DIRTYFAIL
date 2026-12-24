@@ -1236,7 +1236,7 @@ Questions and ideas are welcome in this project's thread in [The Abyss](https://
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+BSD 3-Clause. See [LICENSE](LICENSE).
 
 ---
 

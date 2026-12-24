@@ -22,7 +22,7 @@ interoperability with the Linux kernel possible. We list this here for
 transparency: while the S-box bytes are identical to the kernel's
 table, the rest of `src/fcrypt.c` (table preprocessing, brute-force
 harness, predicates, splitmix64 search) is independently written
-DIRTYFAIL code under the project's MIT license.
+DIRTYFAIL code under the project's BSD-3-Clause license.
 
 If you intend to redistribute DIRTYFAIL in a context where strict
 license compatibility matters, treat `src/fcrypt.c` as carrying the
